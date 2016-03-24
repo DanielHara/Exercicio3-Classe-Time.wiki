@@ -1,0 +1,2 @@
+Este exercício teve por objetivo mostrar as vantagens do encapsulamento. O encapsulamento previne erros, pois apenas os métodos podem acessar as variáveis do tipo private, encapsulando-as. Assim, elas podem ser lidas e manipuladas apenas por métodos conhecidos, que já testamos e cujo funcionamento conhecemos.
+A classe Time foi assim modificada, encapsulando suas variáveis e dando origem a uma classe mais segura, menos propensa a erros do programador, que na função main só poderá usar os métodos da classe para manipular seus objetos.
